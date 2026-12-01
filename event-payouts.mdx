@@ -3,18 +3,6 @@ title: "Event payouts"
 description: "Request an advance, review your post-event statement, and track your ticket payout through payment."
 ---
 
-![Payout Guide Balance Breakdown](/images/payout-guide-balance-breakdown.png "Payout Guide Balance Breakdown")
-
-![Payout Guide Advance Actions](/images/payout-guide-advance-actions.png "Payout Guide Advance Actions")
-
-![Payout Guide Advance Submitted](/images/payout-guide-advance-submitted.png "Payout Guide Advance Submitted")
-
-![Payout Guide Review Actions](/images/payout-guide-review-actions.png "Payout Guide Review Actions")
-
-![Payout Guide Problem Received](/images/payout-guide-problem-received.png "Payout Guide Problem Received")
-
-![Payout Guide Report Problem](/images/payout-guide-report-problem.png "Payout Guide Report Problem")
-
 Before your event ends, you can [request an advance](#request-an-advance-payout). After it ends, PLVR calculates [any remaining payout](#confirm-a-post-event-payout) automatically, even if you took an advance.
 
 Already received a statement by email? Select **View payout in PLVR Business** in the email to open the correct payout, then [review and confirm your statement](#review-and-confirm-your-statement).
@@ -41,11 +29,16 @@ Already received a statement by email? Select **View payout in PLVR Business** i
 
 ## Request an advance payout
 
-Look at **Available to request** on your event’s **Payout** page. This is the amount you can request today.
+On the event’s **Payout** page, check **Available to request**. To request that amount, select **Request payout** (1) at the top right. To check the reserve and deductions first, open **Balance breakdown** (2). [See how to read the balance](#why-cant-i-request-the-full-balance).
 
-1. Select **Request payout**. The window shows the full amount available and how many requests you have left this week.
-2. Under **Pay to**, choose a payout method in the event currency. If you need another method, see [Choose a payout method](#choose-a-payout-method).
-3. Select **Request payout** to submit. The new payout opens with its own ID and an **Under review** status. You can read the **Request summary** and download **Payout Details** immediately.
+<Frame>
+  <img
+    src="/images/payout-guide-advance-actions.png"
+    alt="Event Payout page showing Request payout (1), Balance breakdown (2), and HKD 4,000 available to request."
+  />
+</Frame>
+
+In the **Request payout** window, check the amount and the number of requests left this week. Under **Pay to**, choose a receiving account in the event currency, then select **Request payout** at the bottom right. If you need another account, see [Choose a payout method](#choose-a-payout-method).
 
 <Frame>
   <img
@@ -54,7 +47,16 @@ Look at **Available to request** on your event’s **Payout** page. This is the 
   />
 </Frame>
 
-After you submit, check the status on that payout:
+After you submit, the payout detail page opens. The payout ID appears below the amount, and the status shows **Under review**. On this page, you can read the **Request summary** and download the **Payout Details** CSV from **Documents**.
+
+<Frame>
+  <img
+    src="/images/payout-guide-advance-submitted.png"
+    alt="Submitted HKD 4,000 advance showing its payout ID, Under review status and masked receiving account."
+  />
+</Frame>
+
+Check this payout for updates:
 
 - **Under review** — PLVR is checking the request. The formal PDF is available after PLVR publishes the statement.
 - **Processing** — Your request can go straight to payment processing if the amount and account are unchanged, the original confirmation is valid and there are no adjustments.
@@ -63,6 +65,15 @@ After you submit, check the status on that payout:
 
 ### Why can’t I request the full balance?
 
+On the event’s **Payout** page, select **Balance breakdown** above the balance cards. The panel shows the ticket data cutoff, how much you can request and what has been deducted. In this example, PLVR holds HKD 1,000 in reserve (20% of HKD 5,000 in net ticket proceeds), leaving HKD 4,000 available.
+
+<Frame>
+  <img
+    src="/images/payout-guide-balance-breakdown.png"
+    alt="Open Balance breakdown panel showing HKD 5,000 in net ticket proceeds, a HKD 1,000 event reserve and HKD 4,000 available to request."
+  />
+</Frame>
+
 | Amount | What it tells you |
 | --- | --- |
 | **Total payable to date** | Ticket proceeds after refunds and applicable ticket fees, plus published adjustments. This total includes money already sent. |
@@ -70,14 +81,7 @@ After you submit, check the status on that payout:
 | **Payment Sent** | Money PLVR has recorded as sent. |
 | **Available to request** | The amount you can request now, after the event reserve, previous payouts and request limits. |
 
-PLVR holds 20% of net ticket proceeds in reserve while the event is running. In the example below, HKD 5,000 in net proceeds leaves HKD 4,000 available. Open **Balance breakdown** to see your reserve, published adjustments and the ticket data cutoff. Ticket sales and refunds update daily.
-
-<Frame>
-  <img
-    src="/images/payout-guide-event-balance.png"
-    alt="Event Payout page showing HKD 5,000 payable, HKD 4,000 available and the Request payout button"
-  />
-</Frame>
+While the event is running, ticket sales and refunds update daily.
 
 If **Request payout** is missing, check the message on the event page. The amount can be below the minimum for your currency, or you may have used both requests for the local week starting Monday. A successful request still counts if it is later cancelled. After the event ends, advance requests close. If the page says **Combined payout** or that PLVR handles the event manually, see [Combined and manual payouts](#combined-and-manual-payouts).
 
@@ -87,19 +91,20 @@ After the last session ends, wait for PLVR to prepare your statement. PLVR runs 
 
 PLVR releases the reserve and deducts any advances already sent or still being processed. If an amount is due, the new payout first appears as **Under review**. When the statement is ready, your organization’s owner and admins receive an email with **View payout in PLVR Business**. You can also open the **Action required** payout from the event or organization list.
 
+### Review and confirm your statement
+
+On the **Action required** payout, scroll to **Payout statement**. Check the period, sales, refunds, reserve changes, adjustments and **Total payout**. To check a figure against individual sales or refunds, see [Read your statement and documents](#read-your-statement-and-documents).
+
+The two actions are at the top of the payout detail page, below the payout amount. If the statement looks right, select **Confirm payout** (1). If you need PLVR to check a figure, select **Report a problem** (2) and [send your question](#report-a-problem).
+
 <Frame>
   <img
-    src="/images/payout-guide-post-event-review.png"
-    alt="Post-event payout for HKD 1,700 marked Action required, with Confirm payout and Report a problem"
+    src="/images/payout-guide-review-actions.png"
+    alt="Action required on a HKD 1,700 post-event payout, with Confirm payout (1) and Report a problem (2) in the Review your payout banner."
   />
 </Frame>
 
-### Review and confirm your statement
-
-When you see **Action required**, open **Payout statement** and check the period, sales, refunds, reserve changes, adjustments and **Total payout**. If the figure differs from what you expected, [check the adjustment lines and ticket details](#read-your-statement-and-documents).
-
-- **If everything looks right**, select **Confirm payout**, check **Pay to**, and confirm the amount and receiving account. The status changes to **Processing**.
-- **If something needs checking**, select **Report a problem** before confirming. Describe the line in question. The same payout goes back to **Under review**. Read PLVR’s reply in [Timeline](#follow-the-timeline) and review the statement again when it’s ready.
+In the **Confirm payout** window, check the statement version and **Total payout**. Under **Pay to**, select the receiving account, then select **Confirm payout**. The payout moves to **Processing**.
 
 <Frame>
   <img
@@ -109,6 +114,28 @@ When you see **Action required**, open **Payout statement** and check the period
 </Frame>
 
 If the post-event calculation finds no remaining amount due, there is no new payout to confirm. If a payout already exists and published adjustments bring it to zero, select **Confirm statement**. It closes as **Completed · No payment required**, with no receiving account or transfer required.
+
+### Report a problem
+
+Before confirming, select **Report a problem** beside **Confirm payout**. In **What should PLVR review?**, identify the statement line or amount you want PLVR to check, then select **Send to PLVR**.
+
+<Frame>
+  <img
+    src="/images/payout-guide-report-problem.png"
+    alt="Report a problem window with a question about last-day ticket sales in the HKD 1,700 payout and the Send to PLVR button."
+  />
+</Frame>
+
+The same payout ID now shows **Under review**. Look for **Problem reported to PLVR** below the amount to see the question you sent.
+
+<Frame>
+  <img
+    src="/images/payout-guide-problem-received.png"
+    alt="The same post-event payout showing Under review and the organizer’s submitted question under Problem reported to PLVR."
+  />
+</Frame>
+
+When PLVR replies, open this payout again. You can read the reply in [Timeline](#follow-the-timeline). When the status returns to **Action required**, review the latest statement before confirming.
 
 ## Read your statement and documents
 
@@ -123,13 +150,7 @@ In the example below, the **Requested amount** (1) is HKD 1,800. Under **Adjustm
   />
 </Frame>
 
-Open **Documents** on the same payout to check the figures or save a copy.
-
-| Document | When to use it |
-| --- | --- |
-| **Payout Details** · CSV | Available as soon as the payout is created. Check individual ticket sales and successful refunds included in this payout. Sales appear by ticket, and each refund has its own row and refund ID. For a combined payout, filter by **Event ID** to reconcile one event’s ticket subtotal. |
-| **Settlement Report** · PDF | Available after PLVR publishes the statement. Select **View** or **Download** for the official amount, reserve movements and adjustments. Open **Statement history** for earlier published PDFs. Later adjustments appear on the statement. The CSV keeps the ticket transactions assigned when the payout was created. |
-| **Bank receipt** or **Payment receipt** | Open a shared receipt after the payout shows **Payment Sent**. Any supporting files PLVR shares with you also appear under **Documents**. |
+Find **Documents** on the payout detail page. Select **View** beside **Settlement Report** to read the statement, or **Download** beside the file you need.
 
 <Frame>
   <img
@@ -137,6 +158,12 @@ Open **Documents** on the same payout to check the figures or save a copy.
     alt="Documents for a sent payout with the Settlement Report PDF, Payout Details CSV and bank receipt"
   />
 </Frame>
+
+| Document | When to use it |
+| --- | --- |
+| **Payout Details** · CSV | Available as soon as the payout is created. Check individual ticket sales and successful refunds included in this payout. Sales appear by ticket, and each refund has its own row and refund ID. For a combined payout, filter by **Event ID** to reconcile one event’s ticket subtotal. |
+| **Settlement Report** · PDF | Available after PLVR publishes the statement. Select **View** or **Download** for the official amount, reserve movements and adjustments. If PLVR has published more than one version, open **Statement history** for earlier PDFs. Later adjustments appear on the statement. The CSV keeps the ticket transactions assigned when the payout was created. |
+| **Bank receipt** or **Payment receipt** | Open a shared receipt after the payout shows **Payment Sent**. Any supporting files PLVR shares with you also appear under **Documents**. |
 
 ## Follow the timeline
 
@@ -153,7 +180,7 @@ Scroll to **Timeline** at the bottom of the payout detail page. You can see when
 
 ## Choose a payout method
 
-**Owners and admins.** Open **Payouts** in the top navigation, then select the **Payout methods** tab. Select **Add payout method**, enter the account region and currency, and choose one of the available bank or wallet options. Enter the registered account holder and payment details. Use a saved method’s row menu to edit it or make it the default for that currency.
+**Owners and admins.** Open **Payouts** in the top navigation, select the **Payout methods** tab, then select **Add payout method** at the top right.
 
 <Frame>
   <img
@@ -161,6 +188,8 @@ Scroll to **Timeline** at the bottom of the payout detail page. You can see when
     alt="Organization payout methods showing masked bank accounts, receiving currencies, row menus and Add payout method"
   />
 </Frame>
+
+Choose the account region and receiving currency to see the available bank or wallet options. Enter the registered account holder and payment details. To edit a saved method or make it the default for that currency, open the three-dot menu at the end of its row.
 
 **When requesting or confirming a payout.** Select a saved account in the payout currency under **Pay to**. Managers can choose an existing account for an event they manage. If none is available, ask an owner or admin to add one. After a method is added, return to the payout and select **Request payout** or **Confirm payout** to finish.
 
@@ -170,7 +199,7 @@ Changing the organization’s default affects future selections. A confirmed pay
 
 **To settle several events together**, contact your PLVR representative before any of the events has a payout ID. Automatic combined settlement is available for events in the same organization with the same ticket currency. Your representative sets up the main event and the other events in the group.
 
-On a member event, select **View payouts on main event**. The group shares an advance balance and weekly request limit. On the main event, select **events settle together** to see which events are included. Post-event settlement follows the last session in the group. The statement breaks down ticket proceeds by source event.
+On a member event, select **View payouts on main event** in the **Combined payout** notice.
 
 <Frame>
   <img
@@ -178,5 +207,7 @@ On a member event, select **View payouts on main event**. The group shares an ad
     alt="Combined payout notice on a member event with a button to view payouts on the main event"
   />
 </Frame>
+
+On the main event, select **events settle together** to see which events are included. The group shares an advance balance and weekly request limit. Post-event settlement follows the last session in the group. The statement breaks down ticket proceeds by source event.
 
 **For a different receiving currency, events in different currencies, or another special arrangement**, contact your PLVR representative or [partners@plvr.io](mailto:partners@plvr.io) to discuss manual settlement. Self-service payouts use the event currency. If PLVR is handling the event manually, the event page shows a notice and keeps existing payout records available. Your representative will confirm how to settle the remaining amount.
