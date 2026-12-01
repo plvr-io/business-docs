@@ -100,7 +100,8 @@
               "tickets/ticket-management",
               "tickets/ticket-report",
               "tickets/comp-tickets",
-              "other/payment-links"
+              "other/payment-links",
+              "default-fees"
             ]
           },
           {
