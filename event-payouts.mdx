@@ -36,7 +36,7 @@ On the event’s **Payout** page, check **Available to request**. Select **Reque
   />
 </Frame>
 
-Check the amount and choose an account in the event currency under **Pay to**. If none is listed, owners and admins can select [**Add payout method**](#choose-a-payout-method) here. If you’re an event manager, ask an owner or admin to add one. After choosing or saving an account, select **Request payout** to submit.
+Check the amount and choose an account in the event currency under **Pay to**. If none is listed, owners and admins can select [**Add payout method**](#choose-a-payout-method) here. If you’re an event manager, ask an owner or admin to add one. Compare [transfer fees](/payout-transfer-fees) under **Pay to** and check **Total payout** before selecting **Request payout**. In this example, PLVR will send HKD 3,875 after a HKD 125 fee.
 
 <Frame>
   <img
@@ -54,7 +54,7 @@ Your payout opens as **Under review**, with its ID below the amount. You can rea
   />
 </Frame>
 
-If the status changes to **Processing**, there’s nothing else to do for now. If it changes to **Action required**, [review the statement](#review-and-confirm-your-statement). PLVR may have added an adjustment or asked you to check the receiving account.
+If the status changes to **Processing**, there’s nothing else to do for now. If it changes to **Action required**, [review the statement](#review-and-confirm-your-statement). If PLVR adjusted an advance, you can keep the preselected account or choose another. If PLVR asks you to select an account again, choose one under **Pay to** and confirm the updated amount.
 
 ### Why can’t I request the full balance?
 
@@ -67,7 +67,7 @@ PLVR holds 20% of net ticket proceeds in reserve while the event is running. In 
   />
 </Frame>
 
-**Total payable to date** includes published adjustments and money already sent. **Balance breakdown** shows what was deducted for sent and pending payouts.
+**Total payable to date** includes published adjustments and deducts confirmed transfer fees. In **Balance breakdown**, you can see **Transfer fees** separately from the reserve and from sent or pending payouts.
 
 While the event is running, PLVR updates ticket proceeds daily at 1:00 a.m. in the event’s time zone. Each update includes sales and refunds through the previous day.
 
@@ -92,7 +92,7 @@ When your post-event statement is ready, owners and admins receive an email. Sel
 
 ### Review and confirm your statement
 
-Under **Payout statement**, check the period, sales, refunds and **Total payout**. The [statement example](#read-your-statement-and-documents) shows how to read adjustments. Even if the total stays the same, a new adjustment needs your confirmation.
+Under **Payout statement**, check the period, sales, refunds and **Amount before transfer fee**. The [statement example](#read-your-statement-and-documents) shows how to read adjustments. Even if the total stays the same, a new adjustment needs your confirmation.
 
 Below the payout amount, select **Confirm payout** (1) if the statement looks right. To ask PLVR about a figure before confirming, select [**Report a problem**](#report-a-problem) (2).
 
@@ -103,7 +103,7 @@ Below the payout amount, select **Confirm payout** (1) if the statement looks ri
   />
 </Frame>
 
-Check the statement version and amount. Under **Pay to**, choose a receiving account. Owners and admins can also select **Add payout method** here. After choosing or saving an account, select **Confirm payout**. The status changes to **Processing**.
+Under **Pay to**, choose a receiving account. Owners and admins can also select **Add payout method** here. Compare [transfer fees](/payout-transfer-fees) and check **Total payout**, then select **Confirm payout**. The status changes to **Processing**.
 
 <Frame>
   <img
@@ -138,7 +138,7 @@ When the payout returns to **Action required**, owners and admins receive a new 
 
 ## Read your statement and documents
 
-Each line under **Adjustments** shows a reason and an amount. In this example, the **Requested amount** (1) is HKD 1,800. Under **Adjustments** (2), PLVR deducts a HKD 100 promoter fee and adds HKD 50 in on-site sales. The **Total payout** (3) is HKD 1,750.
+In this advance, **Amount before adjustments and fees** is HKD 1,800. Under **Adjustments**, PLVR deducts a HKD 100 promoter fee and adds HKD 50 in on-site sales. That leaves HKD 1,750 before the transfer fee. The selected account is free, so **Total payout** is HKD 1,750.
 
 <Frame>
   <img
@@ -147,7 +147,7 @@ Each line under **Adjustments** shows a reason and an amount. In this example, t
   />
 </Frame>
 
-An international transfer or a sale in a currency other than the venue’s local currency may carry a settlement fee. If one applies, it appears on the statement before you confirm.
+While the payout method is pending, the statement shows **Amount before transfer fee**. Once the method is confirmed, the **Settlement Report** shows the transfer fee and the amount PLVR will send.
 
 Find these files and any shared attachments under **Documents** on the payout detail page.
 
@@ -169,7 +169,7 @@ The CSV is ready when the payout is created. For the published PDF, select **Vie
 <Accordion title="Why can the CSV and PDF show different totals?">
   The CSV lists the tickets and refunds included when the payout was created. Each refund has its own row and refund ID.
 
-  The PDF also includes reserve changes and any adjustments PLVR made during review.
+  The PDF also includes reserve changes, adjustments made during review and any confirmed transfer fee.
 </Accordion>
 
 ## Follow the timeline
@@ -220,3 +220,15 @@ From a member event, select **View payouts on main event**.
 On the main event, select **events settle together** to see the group. The events share an advance balance and weekly limit. Settlement follows the group’s last session. The statement shows each event’s ticket proceeds. To check an event’s transactions, filter the CSV by **Event ID**.
 
 **Manual settlement.** Self-service payouts use the event currency. If you need a different receiving currency, a group with mixed currencies, or another arrangement, contact your PLVR representative or [partners@plvr.io](mailto:partners@plvr.io). The event’s **Payout** page shows when PLVR is handling settlement manually and keeps earlier payouts available.
+
+![Payout Fees Request](/images/payout-fees-request.png "Payout Fees Request")
+
+![Payout Fees Submitted](/images/payout-fees-submitted.png "Payout Fees Submitted")
+
+![Payout Fees Balance](/images/payout-fees-balance.png "Payout Fees Balance")
+
+![Payout Fees Review](/images/payout-fees-review.png "Payout Fees Review")
+
+![Payout Fees Confirm](/images/payout-fees-confirm.png "Payout Fees Confirm")
+
+![Payout Fees Statement](/images/payout-fees-statement.png "Payout Fees Statement")
