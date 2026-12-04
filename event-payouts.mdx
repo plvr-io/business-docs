@@ -18,9 +18,11 @@ Before your event ends, you can [request an advance](#request-an-advance-payout)
 
 **Across your events.** Open **Payouts** (1) in the top navigation. Search by event name or payout ID, then select the **Payout ID** (2) to see the details. **View summary** shows totals by currency. Owners and admins can manage accounts in **Payout methods** (3).
 
+**Before adjustments and fees** is the amount when the payout was created. **Payout amount** shows **Pending** until the amount is confirmed, then shows the final amount after adjustments and any transfer fee.
+
 <Frame>
   <img
-    src="/images/payout-guide-organization-entry.png"
+    src="/images/payout-list-amounts.png"
     alt="Organization-level Payouts in the top navigation (1), a payout ID in the search results (2), and the Payout methods tab (3)."
   />
 </Frame>
@@ -62,14 +64,14 @@ PLVR holds 20% of net ticket proceeds in reserve while the event is running. In 
 
 <Frame>
   <img
-    src="/images/payout-fees-balance.png"
+    src="/images/payout-balance-order-deductions.png"
     alt="Balance breakdown showing HKD 5,000 in net ticket proceeds, zero transfer fees, a HKD 1,000 reserve and HKD 4,000 available."
   />
 </Frame>
 
 **Total payable to date** includes published adjustments and deducts confirmed transfer fees. In **Balance breakdown**, you can see **Transfer fees** separately from the reserve and from sent or pending payouts.
 
-While the event is running, PLVR updates ticket proceeds daily at 1:00 a.m. in the event’s time zone. Each update includes sales and refunds through the previous day.
+While the event is running, PLVR updates ticket proceeds daily at 1:00 a.m. in the event’s time zone. Each update includes sales, order refunds and order cancellation deductions recorded through the previous day.
 
 <Accordion title="Why is the Request payout button missing?">
   Check the message on the event’s **Payout** page.
@@ -92,7 +94,7 @@ When your post-event statement is ready, owners and admins receive an email. Sel
 
 ### Review and confirm your statement
 
-Under **Payout statement**, check the period, sales, refunds and **Amount before transfer fee**. The [statement example](#read-your-statement-and-documents) shows how to read adjustments. Even if the total stays the same, a new adjustment needs your confirmation.
+Under **Payout statement**, check the period, sales, any order refunds or cancellations, and **Amount before transfer fee**. See [how to read the deductions and check them by order](#read-your-statement-and-documents). Even if the total stays the same, a new adjustment needs your confirmation.
 
 Below the payout amount, select **Confirm payout** (1) if the statement looks right. To ask PLVR about a figure before confirming, select [**Report a problem**](#report-a-problem) (2).
 
@@ -129,7 +131,7 @@ The same payout returns to **Under review**. You’ll see your message under **P
 
 <Frame>
   <img
-    src="/images/payout-guide-problem-received.png"
+    src="/images/payout-problem-under-review.png"
     alt="The same post-event payout showing Under review and the organizer’s submitted question under Problem reported to PLVR."
   />
 </Frame>
@@ -138,14 +140,30 @@ When the payout returns to **Action required**, owners and admins receive a new 
 
 ## Read your statement and documents
 
-In this advance, **Amount before adjustments and fees** is HKD 1,800. Under **Adjustments**, PLVR deducts a HKD 100 promoter fee and adds HKD 50 in on-site sales. That leaves HKD 1,750 before the transfer fee. The selected account is free, so **Total payout** is HKD 1,750.
+Your **Payout statement** and the **Settlement Report** PDF show the same figures for the same version. Below the sales for each event, look for two types of deductions.
+
+- **Order refund** is money refunded to buyers through PLVR.
+- **Order cancellation** is money taken back from your ticket proceeds for a cancelled order, for example when the buyer’s bank reverses the payment.
+
+Each type appears only if it occurred in this payout period. Its line shows one negative total for the event, with **Quantity** blank. In this example, HKD 5,000 in sales less HKD 200 in refunds and HKD 2,000 in cancellations leaves **Net sales** of HKD 2,800. After HKD 560 is held in reserve, **Total payout** is HKD 2,240 with a free transfer.
 
 <Frame>
   <img
-    src="/images/payout-fees-statement.png"
-    alt="Statement showing HKD 1,800 before adjustments and fees, two adjustments, zero transfer fee and a total payout of HKD 1,750."
+    src="/images/payout-order-deductions.png"
+    alt="Statement showing Order refund of minus HKD 200 and Order cancellation of minus HKD 2,000. Net sales are HKD 2,800 and Total payout is HKD 2,240."
   />
 </Frame>
+
+<Accordion title="How do adjustments change my payout?">
+  In this example, **Amount before adjustments and fees** is HKD 1,800. Under **Adjustments**, PLVR deducts a HKD 100 promoter fee and adds HKD 50 in on-site sales. That leaves HKD 1,750 before the transfer fee. The selected account is free, so **Total payout** is HKD 1,750.
+
+  <Frame>
+    <img
+      src="/images/payout-adjustments-statement-v16.png"
+      alt="Statement showing HKD 1,800 before adjustments and fees, two adjustments, zero transfer fee and a total payout of HKD 1,750."
+    />
+  </Frame>
+</Accordion>
 
 While the payout method is pending, the statement shows **Amount before transfer fee**. Once the method is confirmed, the **Settlement Report** shows the transfer fee and the amount PLVR will send.
 
@@ -153,23 +171,29 @@ Find these files and any shared attachments under **Documents** on the payout de
 
 | What do you want to check? | File in Documents |
 | --- | --- |
-| Which ticket sales and refunds are included? | **Payout Details** (CSV) |
+| Which orders make up the sales, refunds and cancellations? | **Payout Details** (CSV) |
 | How did PLVR calculate the payout amount? | **Settlement Report** (PDF) |
 | Where’s the receipt for a sent payment? | **Bank receipt** or **Payment receipt** |
 
 <Frame>
   <img
-    src="/images/payout-guide-documents.png"
+    src="/images/payout-documents-order-details.png"
     alt="Documents for a sent payout with the Settlement Report PDF, Payout Details CSV and bank receipt"
   />
 </Frame>
 
 The CSV is ready when the payout is created. For the published PDF, select **View** or **Download**. If PLVR publishes a new version, earlier PDFs appear under **Statement history**.
 
-<Accordion title="Why can the CSV and PDF show different totals?">
-  The CSV lists the tickets and refunds included when the payout was created. Each refund has its own row and refund ID.
+### Match a deduction to an order
 
-  The PDF also includes reserve changes, adjustments made during review and any confirmed transfer fee.
+1. Open the payout and download **Payout Details** under **Documents**. For a combined payout, filter by **Event ID** to match one event on the statement.
+2. Filter **Transaction Type** to **Order refund** or **Order cancellation**. Use **Order#** to find the original sale, which may be in an earlier payout. **Transaction Time** shows when the refund succeeded or the cancellation deduction was recorded.
+3. Read **Refund Amount** or **Cancellation Amount** as a positive deduction. Each refund has its own **Refund ID**. Each cancellation deduction has its own row and a blank **Refund ID**. In the example above, order **ORD-110-001** lists two ticket numbers in one cell. Count its HKD 1,000 cancellation once. A second order accounts for the other HKD 1,000.
+
+Clear the **Transaction Type** and **Order#** filters before checking the event totals. The two deduction columns match the corresponding statement lines with opposite signs. For each row, **Gross Revenue (Incl. tax)** minus **Refund Amount** minus **Cancellation Amount** equals **Net Revenue**. Add up **Net Revenue** to match the event’s **Net sales**.
+
+<Accordion title="Why can the CSV and PDF show different totals?">
+  The CSV shows ticket transactions included when this payout was created. The PDF also shows reserve changes, adjustments made during review and any confirmed transfer fee. Compare the CSV total with **Net sales** on the PDF.
 </Accordion>
 
 ## Follow the timeline
@@ -198,7 +222,7 @@ Scroll to **Timeline** at the bottom of the payout. You can find PLVR’s reply,
   />
 </Frame>
 
-Choose the region and currency to see the available bank or wallet options. Enter the registered account holder and payment details. To edit a saved method or set it as the default for that currency, use its three-dot menu.
+Choose the region and currency to see the available bank or wallet options. Enter the registered account holder and payment details. For a bank account, have the bank name, bank address, account number or IBAN, SWIFT / BIC and bank code ready. To edit a saved method or set it as the default for that currency, use its three-dot menu.
 
 **Event managers** can select a saved account under **Pay to** for an event they manage. If there’s no account in the event currency, ask an owner or admin to add one. Then return to the payout to finish your request or confirmation.
 
@@ -220,15 +244,3 @@ From a member event, select **View payouts on main event**.
 On the main event, select **events settle together** to see the group. The events share an advance balance and weekly limit. Settlement follows the group’s last session. The statement shows each event’s ticket proceeds. To check an event’s transactions, filter the CSV by **Event ID**.
 
 **Manual settlement.** Self-service payouts use the event currency. If you need a different receiving currency, a group with mixed currencies, or another arrangement, contact your PLVR representative or [partners@plvr.io](mailto:partners@plvr.io). The event’s **Payout** page shows when PLVR is handling settlement manually and keeps earlier payouts available.
-
-![Payout Order Deductions](/images/payout-order-deductions.png "Payout Order Deductions")
-
-![Payout Adjustments Statement V16](/images/payout-adjustments-statement-v16.png "Payout Adjustments Statement V16")
-
-![Payout Balance Order Deductions](/images/payout-balance-order-deductions.png "Payout Balance Order Deductions")
-
-![Payout Documents Order Details](/images/payout-documents-order-details.png "Payout Documents Order Details")
-
-![Payout List Amounts](/images/payout-list-amounts.png "Payout List Amounts")
-
-<img src="/images/payout-problem-under-review.png" alt="Payout Problem Under Review" title="Payout Problem Under Review" />"
